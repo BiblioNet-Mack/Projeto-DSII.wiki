@@ -61,6 +61,7 @@ A Especificação do Caso de Uso descreve as interações entre os atores e o si
 ### 6.4. Diagrama de Caso de Uso
 Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fazendo com que todos entendam o funcionamento de um sistema. Além disso, um DCU é utilizado na análise de requisitos e funcionalidades de um sistema, sendo um modelo de orientação em seu desenvolvimento. Posto isto, o seguinte DCU foi construído para auxiliar nesses aspectos.
 
+![Diagrama em branco](https://github.com/user-attachments/assets/7487405b-0821-4ced-94fa-73b32ed450a6)
 
 
 
