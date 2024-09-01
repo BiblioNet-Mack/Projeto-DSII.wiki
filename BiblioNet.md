@@ -43,4 +43,24 @@ Alguns critérios observados são:
 
 ## 6. Modelo de caso de uso
 
+### 6.1. Casos de uso de negócio por ator
+
+### 6.2. Descrição dos casos de uso
+
+### 6.3. Especificação do principal caso de uso 
+A Especificação do Caso de Uso descreve as interações entre os atores e o sistema, mostrando as funcionalidades específicas que o sistema deve fornecer para atender às necessidades dos usuários. No projeto BiblioNet o principal caso de uso seria a reserva de livro. Dessa forma temos as seguintes especificações:
+
+![image](https://github.com/user-attachments/assets/53d729e1-a2ab-4909-a064-7a337ae34019)
+
+![image](https://github.com/user-attachments/assets/9e05f0f2-5c2a-4fcd-8f94-0050e7a662d6)
+
+![image](https://github.com/user-attachments/assets/9c6ce4be-800f-406a-8cb0-bbd4dfd4ddd4)
+
+![image](https://github.com/user-attachments/assets/a3c7092a-178e-432d-90d8-7ed755aec5c1)
+
+### 6.4. Diagrama de Caso de Uso
+Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fazendo com que todos entendam o funcionamento de um sistema. Além disso, um DCU é utilizado na análise de requisitos e funcionalidades de um sistema, sendo um modelo de orientação em seu desenvolvimento. Posto isto, o seguinte DCU foi construído para auxiliar nesses aspectos.
+
+
+
 
