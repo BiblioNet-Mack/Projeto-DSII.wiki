@@ -52,7 +52,7 @@ Alguns critérios observados são:
 4. **Visualizar catálogo:** O Leitor pode ver a lista completa de livros disponíveis na biblioteca.
 5. **Pesquisar livros:** O Leitor pode procurar por livros específicos no sistema.
 6. **Visualizar detalhes do livro (<<extend>>):** O Leitor pode acessar informações detalhadas de um livro após visualizá-lo no catálogo ou após pesquisar.
-7. **Reservar livros (<<extend>>):** O Leitor pode reservar livros após encontrá-los no catálogo ou após realizar uma pesquisa.
+7. **Reservar livros:** O Leitor pode reservar livros após encontrá-los no catálogo ou após realizar uma pesquisa.
 8. **Renovar livro (<<extend>>):** O Leitor pode renovar o prazo de um livro emprestado que foi reservado anteriormente.
 
 #### **Administrador:**
