@@ -45,7 +45,57 @@ Alguns critérios observados são:
 
 ### 6.1. Casos de uso de negócio por ator
 
+#### **Leitor:**
+1. **Realizar cadastro:** O Leitor pode criar uma conta no sistema fornecendo suas informações pessoais.
+2. **Realizar login:** O Leitor pode acessar sua conta no sistema usando suas credenciais.
+3. **Atualizar cadastro:** O Leitor pode modificar suas informações pessoais cadastradas no sistema.
+4. **Visualizar catálogo:** O Leitor pode ver a lista completa de livros disponíveis na biblioteca.
+5. **Pesquisar livros:** O Leitor pode procurar por livros específicos no sistema.
+6. **Visualizar detalhes do livro (<<extend>>):** O Leitor pode acessar informações detalhadas de um livro após visualizá-lo no catálogo ou após pesquisar.
+7. **Reservar livros (<<extend>>):** O Leitor pode reservar livros após encontrá-los no catálogo ou após realizar uma pesquisa.
+8. **Renovar livro (<<extend>>):** O Leitor pode renovar o prazo de um livro emprestado que foi reservado anteriormente.
+
+#### **Administrador:**
+1. **Gerenciar reservas:** O Administrador pode revisar, aprovar ou cancelar reservas feitas pelos leitores.
+2. **Manter livros:** O Administrador pode adicionar, remover ou atualizar informações sobre os livros no catálogo.
+3. **Gerenciar empréstimos:** O Administrador pode acompanhar o status dos empréstimos, incluindo registro, devolução e aplicação de multas, se aplicável.
+
 ### 6.2. Descrição dos casos de uso
+
+#### **Leitor:**
+1. **Realizar cadastro:**
+   - **Descrição:** Permite que o Leitor crie uma conta no sistema fornecendo informações como nome, e-mail, e senha. Após o cadastro, o usuário pode acessar outras funcionalidades do sistema.
+
+2. **Realizar login:**
+   - **Descrição:** Permite que o Leitor acesse o sistema inserindo seu nome de usuário e senha. Após o login, o Leitor pode realizar operações como visualizar o catálogo, reservar livros, etc.
+
+3. **Atualizar cadastro:**
+   - **Descrição:** Permite que o Leitor altere suas informações pessoais cadastradas no sistema, como nome, e-mail, e senha.
+
+4. **Visualizar catálogo:**
+   - **Descrição:** Permite que o Leitor veja a lista completa de livros disponíveis na biblioteca, podendo navegar entre os diferentes títulos disponíveis.
+
+5. **Pesquisar livros:**
+   - **Descrição:** Permite que o Leitor busque por livros específicos no sistema, utilizando critérios de busca como título, autor, ou categoria.
+
+6. **Visualizar detalhes do livro (<<extend>>):**
+   - **Descrição:** Permite que o Leitor veja informações detalhadas de um livro, como autor, sinopse, e disponibilidade, após ter visualizado o catálogo. Este caso de uso é uma extensão de "Visualizar catálogo".
+
+7. **Reservar livros:**
+   - **Descrição:** Permite que o Leitor reserve um livro disponível ou atualmente emprestado. A reserva pode ser feita após visualizar o catálogo ou realizar uma pesquisa.
+
+8. **Renovar livro (<<extend>>):**
+   - **Descrição:** Permite que o Leitor estenda o prazo de devolução de um livro que ele já possui. Esta funcionalidade só pode ser utilizada para livros que foram reservados anteriormente. Este caso de uso é uma extensão de "Reservar livros".
+
+#### **Administrador:**
+1. **Gerenciar reservas:**
+   - **Descrição:** Permite que o Administrador revise, aprove ou cancele reservas feitas pelos Leitores. O Administrador pode verificar a disponibilidade do livro e decidir sobre a aprovação da reserva.
+
+2. **Manter livros:**
+   - **Descrição:** Permite que o Administrador adicione, remova ou atualize informações sobre os livros no catálogo da biblioteca. Isso inclui ajustar quantidades de exemplares, corrigir informações ou retirar títulos obsoletos.
+
+3. **Gerenciar empréstimos:**
+   - **Descrição:** Permite que o Administrador acompanhe o status dos empréstimos realizados pelos Leitores. O Administrador pode registrar novos empréstimos, processar devoluções e aplicar multas ou outras penalidades em caso de atraso.
 
 ### 6.3. Especificação do principal caso de uso 
 A Especificação do Caso de Uso descreve as interações entre os atores e o sistema, mostrando as funcionalidades específicas que o sistema deve fornecer para atender às necessidades dos usuários. No projeto BiblioNet o principal caso de uso seria a reserva de livro. Dessa forma temos as seguintes especificações:
