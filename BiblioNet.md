@@ -53,7 +53,7 @@ Alguns critérios observados são:
 5. **Pesquisar livros:** O Leitor pode procurar por livros específicos no sistema.
 6. **Visualizar detalhes do livro (<<extend>>):** O Leitor pode acessar informações detalhadas de um livro após visualizá-lo no catálogo ou após pesquisar.
 7. **Reservar livros:** O Leitor pode reservar livros após encontrá-los no catálogo ou após realizar uma pesquisa.
-8. **Renovar livro (<<extend>>):** O Leitor pode renovar o prazo de um livro emprestado que foi reservado anteriormente.
+8. **Renovar livro (<<extend>>):** O Leitor pode renovar o prazo de um livro emprestado que já possui.
 
 #### **Administrador:**
 1. **Gerenciar reservas:** O Administrador pode revisar, aprovar ou cancelar reservas feitas pelos leitores.
