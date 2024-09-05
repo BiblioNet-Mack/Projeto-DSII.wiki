@@ -42,6 +42,7 @@ Alguns critérios observados são:
 6. Manutenção: O código do sistema deve ser modular e de fácil manutenção, permitindo atualizações e correções com mínima interferência no funcionamento.
 
 ## 6. Modelo de caso de uso
+Com isso temos o seguinte modelo de caso de uso do projeto BiblioNet. 
 
 ### 6.1. Casos de uso de negócio por ator
 
@@ -55,10 +56,10 @@ Alguns critérios observados são:
 7. **Reservar livros:** O Leitor pode reservar livros após encontrá-los no catálogo ou após realizar uma pesquisa.
 8. **Renovar livro (<<extend>>):** O Leitor pode renovar o prazo de um livro emprestado que já possui.
 
-#### **Administrador:**
-1. **Gerenciar reservas:** O Administrador pode revisar, aprovar ou cancelar reservas feitas pelos leitores.
-2. **Manter livros:** O Administrador pode adicionar, remover ou atualizar informações sobre os livros no catálogo.
-3. **Gerenciar empréstimos:** O Administrador pode acompanhar o status dos empréstimos, incluindo registro, devolução e aplicação de multas, se aplicável.
+#### **Bibliotecário:**
+1. **Gerenciar reservas:** O Bibliotecário pode revisar, aprovar ou cancelar reservas feitas pelos leitores.
+2. **Manter livros:** O Bibliotecário pode adicionar, remover ou atualizar informações sobre os livros no catálogo.
+3. **Gerenciar empréstimos:** O Bibliotecário pode acompanhar o status dos empréstimos, incluindo registro, devolução e aplicação de multas, se aplicável.
 
 ### 6.2. Descrição dos casos de uso
 
@@ -87,31 +88,28 @@ Alguns critérios observados são:
 8. **Renovar livro (<<extend>>):**
    - **Descrição:** Permite que o Leitor estenda o prazo de devolução de um livro que ele já possui. Esta funcionalidade só pode ser utilizada para livros que foram reservados anteriormente. Este caso de uso é uma extensão de "Reservar livros".
 
-#### **Administrador:**
+#### **Bibliotecário:**
 1. **Gerenciar reservas:**
-   - **Descrição:** Permite que o Administrador revise, aprove ou cancele reservas feitas pelos Leitores. O Administrador pode verificar a disponibilidade do livro e decidir sobre a aprovação da reserva.
+   - **Descrição:** Permite que o Bibliotecário revise, aprove ou cancele reservas feitas pelos Leitores. O Bibliotecário pode verificar a disponibilidade do livro e decidir sobre a aprovação da reserva.
 
 2. **Manter livros:**
-   - **Descrição:** Permite que o Administrador adicione, remova ou atualize informações sobre os livros no catálogo da biblioteca. Isso inclui ajustar quantidades de exemplares, corrigir informações ou retirar títulos obsoletos.
+   - **Descrição:** Permite que o Bibliotecário adicione, remova ou atualize informações sobre os livros no catálogo da biblioteca. Isso inclui ajustar quantidades de exemplares, corrigir informações ou retirar títulos obsoletos.
 
 3. **Gerenciar empréstimos:**
-   - **Descrição:** Permite que o Administrador acompanhe o status dos empréstimos realizados pelos Leitores. O Administrador pode registrar novos empréstimos, processar devoluções e aplicar multas ou outras penalidades em caso de atraso.
+   - **Descrição:** Permite que o Bibliotecário acompanhe o status dos empréstimos realizados pelos Leitores. O Bibliotecário pode registrar novos empréstimos, processar devoluções e aplicar multas ou outras penalidades em caso de atraso.
 
 ### 6.3. Especificação do principal caso de uso 
 A Especificação do Caso de Uso descreve as interações entre os atores e o sistema, mostrando as funcionalidades específicas que o sistema deve fornecer para atender às necessidades dos usuários. No projeto BiblioNet o principal caso de uso seria a reserva de livro. Dessa forma temos as seguintes especificações:
 
-![image](https://github.com/user-attachments/assets/53d729e1-a2ab-4909-a064-7a337ae34019)
+![image](https://github.com/user-attachments/assets/0197b4de-4466-486d-8c24-116c7366faca)
 
-![image](https://github.com/user-attachments/assets/9e05f0f2-5c2a-4fcd-8f94-0050e7a662d6)
+![image](https://github.com/user-attachments/assets/bb5c1d96-20aa-4db2-ba3b-da5f7e28024b)
 
-![image](https://github.com/user-attachments/assets/9c6ce4be-800f-406a-8cb0-bbd4dfd4ddd4)
+![image](https://github.com/user-attachments/assets/4562d0e8-7515-47ae-a4d8-6f80d837b88e)
 
-![image](https://github.com/user-attachments/assets/a3c7092a-178e-432d-90d8-7ed755aec5c1)
+![image](https://github.com/user-attachments/assets/e79d1683-8749-45fd-928c-04747b0b9511)
 
 ### 6.4. Diagrama de Caso de Uso
 Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fazendo com que todos entendam o funcionamento de um sistema. Além disso, um DCU é utilizado na análise de requisitos e funcionalidades de um sistema, sendo um modelo de orientação em seu desenvolvimento. Posto isto, o seguinte DCU foi construído para auxiliar nesses aspectos.
 
-![Diagrama em branco](https://github.com/user-attachments/assets/7487405b-0821-4ced-94fa-73b32ed450a6)
-
-
-
+![Diagrama em branco (1)](https://github.com/user-attachments/assets/50be21af-8867-4792-981f-ef57eb9b422f)
