@@ -135,4 +135,4 @@ Inspirando-se em padrões de e-commerce, o acervo foi tratado como um catálogo 
 
 ![iPhone 14 Plus - 5 (1)](https://github.com/user-attachments/assets/4cc79985-aea4-44c3-adcf-3b8eff5b1f2a)
 
-![iPhone 14 Plus - 6 (1)](https://github.com/user-attachments/assets/b8fa581c-7658-4190-a88f-49794b1041ea)
+![iPhone 14 Plus - 6 (2)](https://github.com/user-attachments/assets/d465bf0d-c861-4c1a-917e-d5b1f341a248)
