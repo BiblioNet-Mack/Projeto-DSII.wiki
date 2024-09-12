@@ -47,19 +47,19 @@ Com isso temos o seguinte modelo de caso de uso do projeto BiblioNet.
 ### 6.1. Casos de uso de negócio por ator
 
 #### **Leitor:**
-1. **Realizar cadastro:** O Leitor pode criar uma conta no sistema fornecendo suas informações pessoais.
-2. **Realizar login:** O Leitor pode acessar sua conta no sistema usando suas credenciais.
-3. **Atualizar cadastro:** O Leitor pode modificar suas informações pessoais cadastradas no sistema.
-4. **Visualizar catálogo:** O Leitor pode ver a lista completa de livros disponíveis na biblioteca.
-5. **Pesquisar livros:** O Leitor pode procurar por livros específicos no sistema.
-6. **Visualizar detalhes do livro (<<extend>>):** O Leitor pode acessar informações detalhadas de um livro após visualizá-lo no catálogo ou após pesquisar.
-7. **Reservar livros:** O Leitor pode reservar livros após encontrá-los no catálogo ou após realizar uma pesquisa.
-8. **Renovar livro (<<extend>>):** O Leitor pode renovar o prazo de um livro emprestado que já possui.
+1. **Realizar cadastro:** O Leitor acessa a página de cadastro, preenche seus dados pessoais (nome, e-mail, senha) e confirma a criação de sua conta. O sistema valida os dados e registra o novo usuário.
+2. **Realizar login:** O Leitor insere suas credenciais (e-mail e senha) na página de login. O sistema verifica a autenticidade das informações e, se corretas, permite o acesso ao ambiente de usuário.
+3. **Atualizar cadastro:** O Leitor acessa sua conta, seleciona a opção de atualização de perfil, modifica suas informações pessoais (ex.: nome, e-mail) e salva as alterações. O sistema valida e atualiza os dados.
+4. **Visualizar catálogo:** O Leitor navega pelo catálogo de livros, podendo visualizar a lista completa de títulos disponíveis na biblioteca. O sistema exibe informações básicas de cada livro, como título e autor.
+5. **Pesquisar livros:** O Leitor utiliza a função de busca, inserindo critérios como título, autor ou categoria. O sistema filtra o catálogo e retorna uma lista de livros que correspondem aos critérios fornecidos.
+6. **Visualizar detalhes do livro (<<extend>>):** O Leitor seleciona um livro do catálogo ou dos resultados de pesquisa e acessa uma página com informações detalhadas, como sinopse, autor, ano de publicação e disponibilidade atual.
+7. **Reservar livros:** O Leitor escolhe um livro disponível no catálogo, solicita a reserva e confirma a operação. O sistema registra a reserva, atualiza a disponibilidade do livro e envia uma confirmação ao usuário.
+8. **Renovar livro (<<extend>>):** O Leitor acessa sua lista de empréstimos, seleciona o livro que deseja renovar e solicita a extensão do prazo. O sistema verifica a elegibilidade e, se permitido, renova o prazo de devolução.
 
 #### **Bibliotecário:**
-1. **Gerenciar reservas:** O Bibliotecário pode revisar, aprovar ou cancelar reservas feitas pelos leitores.
-2. **Manter livros:** O Bibliotecário pode adicionar, remover ou atualizar informações sobre os livros no catálogo.
-3. **Gerenciar empréstimos:** O Bibliotecário pode acompanhar o status dos empréstimos, incluindo registro, devolução e aplicação de multas, se aplicável.
+1. **Gerenciar reservas:** O Bibliotecário acessa a lista de reservas pendentes, revisa as solicitações, verifica a disponibilidade dos livros e aprova ou cancela as reservas conforme necessário. O sistema atualiza o status das reservas.
+2. **Manter livros:** O Bibliotecário acessa o módulo de gerenciamento de catálogo, onde pode adicionar novos títulos, atualizar informações (ex.: número de exemplares) ou remover livros obsoletos. O sistema reflete as mudanças no catálogo.
+3. **Gerenciar empréstimos:** O Bibliotecário monitora os empréstimos ativos, registra novos empréstimos, processa devoluções e aplica multas em caso de atraso. O sistema atualiza o histórico do usuário e o status dos livros.
 
 ### 6.2. Descrição dos casos de uso
 
@@ -101,13 +101,13 @@ Com isso temos o seguinte modelo de caso de uso do projeto BiblioNet.
 ### 6.3. Especificação do principal caso de uso 
 A Especificação do Caso de Uso descreve as interações entre os atores e o sistema, mostrando as funcionalidades específicas que o sistema deve fornecer para atender às necessidades dos usuários. No projeto BiblioNet o principal caso de uso seria a reserva de livro. Dessa forma temos as seguintes especificações:
 
-![image](https://github.com/user-attachments/assets/0197b4de-4466-486d-8c24-116c7366faca)
+![image](https://github.com/user-attachments/assets/628b57a1-c25b-4cd2-8e40-c215bbc9c6d1)
 
-![image](https://github.com/user-attachments/assets/bb5c1d96-20aa-4db2-ba3b-da5f7e28024b)
+![image](https://github.com/user-attachments/assets/db45b386-569e-4479-8851-965da1f727b8)
 
-![image](https://github.com/user-attachments/assets/4562d0e8-7515-47ae-a4d8-6f80d837b88e)
+![image](https://github.com/user-attachments/assets/db4cdce2-0a2e-4ff4-9467-029f567b3c93)
 
-![image](https://github.com/user-attachments/assets/e79d1683-8749-45fd-928c-04747b0b9511)
+![image](https://github.com/user-attachments/assets/c76347fb-4748-4601-9d48-fb4a84cdb086)
 
 ### 6.4. Diagrama de Caso de Uso
 Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fazendo com que todos entendam o funcionamento de um sistema. Além disso, um DCU é utilizado na análise de requisitos e funcionalidades de um sistema, sendo um modelo de orientação em seu desenvolvimento. Posto isto, o seguinte DCU foi construído para auxiliar nesses aspectos.
