@@ -14,6 +14,8 @@ Projeto para a disciplina de Desenvolvimento de Sistemas II do 3º semestre de S
 4. [Clientes, usuários e demais envolvidos](#4-clientes-usuários-e-demais-envolvidos)
 5. [Principais critérios de qualidade](#5-principais-critérios-de-qualidade)
 6. [Modelo de caso de uso](#6-modelo-de-caso-de-uso)
+7. [Modelo de domínio](#7-modelo-de-domínio)
+8. [Prototipação](#8-prototipação)
 
 ## 1. Problema ou oportunidade percebida
 Atualmente, bibliotecas e centros de leitura enfrentam desafios na gestão de empréstimos de livros, como a falta de controle sobre prazos de devolução, dificuldade em rastrear a disponibilidade de livros e ineficiência na comunicação com usuários. Há uma oportunidade de modernizar e automatizar esses processos, tornando-os mais ágeis e confiáveis por meio de um sistema de gerenciamento centralizado.
@@ -113,3 +115,24 @@ A Especificação do Caso de Uso descreve as interações entre os atores e o si
 Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fazendo com que todos entendam o funcionamento de um sistema. Além disso, um DCU é utilizado na análise de requisitos e funcionalidades de um sistema, sendo um modelo de orientação em seu desenvolvimento. Posto isto, o seguinte DCU foi construído para auxiliar nesses aspectos.
 
 ![Diagrama em branco (1)](https://github.com/user-attachments/assets/50be21af-8867-4792-981f-ef57eb9b422f)
+
+## 7. Modelo de domínio
+A modelagem do sistema de gerenciamento de empréstimos de livros foi realizada com base em dois pilares principais: os casos de uso elaborados durante a fase inicial do projeto e a adaptação de padrões de análise usados em sistemas de e-commerce. Essa combinação permitiu a criação de um modelo flexível, robusto e focado nas necessidades específicas das bibliotecas, mas que também tira proveito de boas práticas amplamente aplicadas no mercado digital.
+
+![image](https://github.com/user-attachments/assets/b58f777e-c803-493e-8e4d-6ff232e65551)
+
+Inspirando-se em padrões de e-commerce, o acervo foi tratado como um catálogo de produtos, com funcionalidades de busca e filtros. A reserva de livros se assemelha a um carrinho de compras, enquanto os empréstimos foram modelados como pedidos em um e-commerce. Adaptações importantes incluíram o bloqueio de livros durante a reserva, notificações automáticas sobre prazos e multas, e o histórico de empréstimos, similar ao histórico de pedidos em lojas virtuais. Dessa forma, temos a seguinte modelagem:
+
+![image](https://github.com/user-attachments/assets/4bf5c63e-9eff-4ab3-9ee2-1af10fc29464)
+
+## 8. Prototipação
+
+![iPhone 14 Plus - 1 (1)](https://github.com/user-attachments/assets/9299ef2c-e62b-42e0-9f1d-ebd28e53d4ff)
+
+![iPhone 14 Plus - 3](https://github.com/user-attachments/assets/fb7d3899-7a91-4a73-b6f7-34f03c50406f)
+
+![iPhone 14 Plus - 4](https://github.com/user-attachments/assets/bde81bca-5d9a-4229-b172-7f864cb7a26f)
+
+![iPhone 14 Plus - 5 (1)](https://github.com/user-attachments/assets/4cc79985-aea4-44c3-adcf-3b8eff5b1f2a)
+
+![iPhone 14 Plus - 6 (1)](https://github.com/user-attachments/assets/b8fa581c-7658-4190-a88f-49794b1041ea)
