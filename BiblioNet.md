@@ -169,3 +169,9 @@ Além disso, logo abaixo de cada título, é indicada a data de devolução, aux
 Além das páginas já mencionadas, o aplicativo também conta com a seção "Curtidos", onde são armazenados os livros que o usuário favoritou, para que possa facilmente encontrá-los e considerá-los para possíveis futuras reservas. Por fim, a página de "Configurações" oferece suporte tanto para questões relacionadas ao usuário quanto à plataforma em si, proporcionando uma área dedicada à resolução de problemas e ao auxílio ao cliente.
 
 ![iPhone 14 Plus - 6 (2)](https://github.com/user-attachments/assets/d465bf0d-c861-4c1a-917e-d5b1f341a248)
+
+Para ter mais detalhes do protótipo é possível acessar o Figma pelos seguintes links:
+
+[Projeto BiblioNet](https://www.figma.com/design/8E92pM1y8HPF9zd9I6rshW/BiblioNet?node-id=0-1&m=dev&t=WJtzGg63YghH2VNs-1)
+
+[Protótipo Navegável](https://www.figma.com/proto/8E92pM1y8HPF9zd9I6rshW/BiblioNet?node-id=0-1&t=WJtzGg63YghH2VNs-1)
