@@ -121,17 +121,47 @@ A modelagem do sistema de gerenciamento de empréstimos de livros foi realizada 
 
 ![image](https://github.com/user-attachments/assets/b58f777e-c803-493e-8e4d-6ff232e65551)
 
-Inspirando-se em padrões de e-commerce, o acervo foi tratado como um catálogo de produtos, com funcionalidades de busca e filtros. A reserva de livros se assemelha a um carrinho de compras, enquanto os empréstimos foram modelados como pedidos em um e-commerce. Adaptações importantes incluíram o bloqueio de livros durante a reserva, notificações automáticas sobre prazos e multas, e o histórico de empréstimos, similar ao histórico de pedidos em lojas virtuais. Dessa forma, temos a seguinte modelagem:
+Inspirando-se em padrões de e-commerce, o acervo foi tratado como um catálogo de produtos, com funcionalidades de busca e filtros. A reserva de livros se assemelha a um carrinho de compras, enquanto os empréstimos foram modelados como pedidos em um e-commerce. Adaptações importantes incluíram o bloqueio de livros durante a reserva, notificações automáticas sobre prazos e multas, e o histórico de empréstimos, similar ao histórico de pedidos em lojas virtuais.
+
 ### 7.1 Análise dos atributos
+A partir do modelo construído, a seguinte Análise dos Atributos detalha as principais características de cada entidade do sistema.
+
 ![image](https://github.com/user-attachments/assets/08fe8a53-dd77-4345-ba6f-1c5d80af2680)
+
 ## 8. Prototipação
+Na primeira imagem, é apresentada a tela inicial do nosso aplicativo, evidenciando algumas de suas principais funcionalidades. No topo da interface, observa-se a conta do usuário, um elemento necessário para a reserva de livros e a identificação do cliente. Após realizar o login/criar uma nova conta, o usuário é direcionado a diversas opções de navegação que facilitam a busca pelo livro desejado.
+
+A página inicial oferece filtros avançados por gêneros literários, o que otimiza a experiência de busca. Além disso, são exibidas recomendações personalizadas baseadas nas avaliações e críticas mais populares, promovendo os títulos de maior destaque no mundo da literatura. 
+
+Vale observar a navegação intuitiva proporcionada pela barra de menus localizada na parte inferior da tela, permitindo a transição rápida entre diferentes seções do aplicativo. Essa estrutura garante uma experiência de uso simples e eficiente, melhorando a interação com o fluxo digital e o processo de reserva de livros.
 
 ![iPhone 14 Plus - 1 (1)](https://github.com/user-attachments/assets/9299ef2c-e62b-42e0-9f1d-ebd28e53d4ff)
 
+Já na segunda imagem, ao acessarmos a tela de "Busca" de nosso aplicativo, são observadas funcionalidades adicionais que tornam a pesquisa por livros ainda mais prática e atrativa. Na parte superior da página, destacam-se os nomes dos mais renomados autores da literatura mundial. O aplicativo se mostra bastante interativo, permitindo que, com um simples clique na foto de cada autor, o usuário seja direcionado para uma página dedicada às obras mais famosas do autor em questão.
+
+Além do filtro por gênero literário já mencionado, a tela de busca conta com uma barra de pesquisa localizada no topo, possibilitando ao usuário verificar rapidamente a disponibilidade dos livros desejados.
+
+Outro elemento que enriquece a experiência do usuário é a apresentação dos livros com uma breve descrição ao lado esquerdo da imagem da capa. Essa característica tem como objetivo despertar o interesse do leitor, incentivando-o a explorar mais detalhes sobre a obra em questão.
+
 ![iPhone 14 Plus - 3](https://github.com/user-attachments/assets/fb7d3899-7a91-4a73-b6f7-34f03c50406f)
+
+Na terceira imagem, observamos o que ocorre quando o usuário seleciona um livro específico de seu interesse, como o título "1984" de George Orwell, nesse
+caso. Ao clicar no livro desejado, a breve descrição apresentada na tela anterior se expande, revelando informações mais detalhadas sobre a obra em questão.
+
+Nesta página, além de um resumo completo do livro, o usuário pode visualizar o número de capítulos, o total de curtidas e o número de leituras da obra. Esses dados fornecem uma visão mais ampla sobre a popularidade e a relevância do título. Também está presente nessa página o botão de "Reservar", que facilita o processo de reserva do livro, garantindo uma experiência prática e eficiente para o usuário.
 
 ![iPhone 14 Plus - 4](https://github.com/user-attachments/assets/bde81bca-5d9a-4229-b172-7f864cb7a26f)
 
+A quarta imagem apresenta a tela seguinte, exibida após o usuário selecionar o botão "Reservar" mencionado anteriormente. Nesta nova página, o leitor tem a possibilidade de escolher os dias em que deseja alugar o livro, respeitando, claro, a disponibilidade da obra.
+
+Uma vez definida a data de reserva, o usuário pode concluir o processo clicando no botão "Confirmar", garantindo assim a garantia da obra escolhida. Esse fluxo simples e direto visa proporcionar uma experiência eficiente e intuitiva, facilitando a gestão de reservas.
+
 ![iPhone 14 Plus - 5 (1)](https://github.com/user-attachments/assets/4cc79985-aea4-44c3-adcf-3b8eff5b1f2a)
+
+Na quinta e última imagem, é exibida a página "Empréstimos" do nosso aplicativo, que apresenta os livros atualmente emprestados e em leitura pelo usuário. Nessa tela, o usuário tem a opção de renovar o empréstimo dos livros, permitindo que permaneça com a obra por um período maior, caso necessário.
+
+Além disso, logo abaixo de cada título, é indicada a data de devolução, auxiliando o usuário a se organizar para não perder o prazo de devolução e não ser multado.
+
+Além das páginas já mencionadas, o aplicativo também conta com a seção "Curtidos", onde são armazenados os livros que o usuário favoritou, para que possa facilmente encontrá-los e considerá-los para possíveis futuras reservas. Por fim, a página de "Configurações" oferece suporte tanto para questões relacionadas ao usuário quanto à plataforma em si, proporcionando uma área dedicada à resolução de problemas e ao auxílio ao cliente.
 
 ![iPhone 14 Plus - 6 (2)](https://github.com/user-attachments/assets/d465bf0d-c861-4c1a-917e-d5b1f341a248)
