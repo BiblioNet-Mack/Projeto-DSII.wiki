@@ -56,7 +56,8 @@ Com isso temos o seguinte modelo de caso de uso do projeto BiblioNet.
 5. **Pesquisar livros:** O Leitor utiliza a função de busca, inserindo critérios como título, autor ou categoria. O sistema filtra o catálogo e retorna uma lista de livros que correspondem aos critérios fornecidos.
 6. **Visualizar detalhes do livro (<<extend>>):** O Leitor seleciona um livro do catálogo ou dos resultados de pesquisa e acessa uma página com informações detalhadas, como sinopse, autor, ano de publicação e disponibilidade atual.
 7. **Reservar livros:** O Leitor escolhe um livro disponível no catálogo, solicita a reserva e confirma a operação. O sistema registra a reserva, atualiza a disponibilidade do livro e envia uma confirmação ao usuário.
-8. **Renovar livro (<<extend>>):** O Leitor acessa sua lista de empréstimos, seleciona o livro que deseja renovar e solicita a extensão do prazo. O sistema verifica a elegibilidade e, se permitido, renova o prazo de devolução.
+8. **Realizar empréstimo (<<extend>>):** O Leitor retira o livro fisicamente na biblioteca. O sistema registra automaticamente a operação de empréstimo no momento da retirada e define a data de devolução para 15 dias após a data da retirada. O sistema atualiza a disponibilidade do livro e notifica o usuário sobre a data de devolução.
+9. **Renovar livro (<<extend>>):** O Leitor acessa sua lista de empréstimos, seleciona o livro que deseja renovar e solicita a extensão do prazo. O sistema verifica a elegibilidade e, se permitido, renova o prazo de devolução.
 
 #### **Bibliotecário:**
 1. **Gerenciar reservas:** O Bibliotecário acessa a lista de reservas pendentes, revisa as solicitações, verifica a disponibilidade dos livros e aprova ou cancela as reservas conforme necessário. O sistema atualiza o status das reservas.
@@ -87,7 +88,10 @@ Com isso temos o seguinte modelo de caso de uso do projeto BiblioNet.
 7. **Reservar livros:**
    - **Descrição:** Permite que o Leitor reserve um livro disponível ou atualmente emprestado. A reserva pode ser feita após visualizar o catálogo ou realizar uma pesquisa.
 
-8. **Renovar livro (<<extend>>):**
+8. **Realizar empréstimo (<<extend>>):**
+   - **Descrição:** Permite que o Leitor retire fisicamente um livro reservado na biblioteca. Ao realizar a retirada, o sistema registra automaticamente a operação de empréstimo e define a data de devolução para 15 dias após a data da retirada. O sistema atualiza a disponibilidade do livro e notifica o usuário sobre a data de devolução.
+
+9. **Renovar livro (<<extend>>):**
    - **Descrição:** Permite que o Leitor estenda o prazo de devolução de um livro que ele já possui. Esta funcionalidade só pode ser utilizada para livros que foram reservados anteriormente. Este caso de uso é uma extensão de "Reservar livros".
 
 #### **Bibliotecário:**
@@ -114,7 +118,7 @@ A Especificação do Caso de Uso descreve as interações entre os atores e o si
 ### 6.4. Diagrama de Caso de Uso
 Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fazendo com que todos entendam o funcionamento de um sistema. Além disso, um DCU é utilizado na análise de requisitos e funcionalidades de um sistema, sendo um modelo de orientação em seu desenvolvimento. Posto isto, o seguinte DCU foi construído para auxiliar nesses aspectos.
 
-![Diagrama em branco (1)](https://github.com/user-attachments/assets/50be21af-8867-4792-981f-ef57eb9b422f)
+![image](https://github.com/user-attachments/assets/ef72c5cc-509e-4c48-8e45-0b12b3dc415b)
 
 ## 7. Modelo de domínio
 A modelagem do sistema de gerenciamento de empréstimos de livros foi realizada com base em dois pilares principais: os casos de uso elaborados durante a fase inicial do projeto e a adaptação de padrões de análise usados em sistemas de e-commerce. Essa combinação permitiu a criação de um modelo flexível, robusto e focado nas necessidades específicas das bibliotecas, mas que também tira proveito de boas práticas amplamente aplicadas no mercado digital.
