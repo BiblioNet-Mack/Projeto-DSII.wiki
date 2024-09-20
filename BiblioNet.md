@@ -123,7 +123,7 @@ Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fa
 ## 7. Modelo de domínio
 A modelagem do sistema de gerenciamento de empréstimos de livros foi realizada com base em dois pilares principais: os casos de uso elaborados durante a fase inicial do projeto e a adaptação de padrões de análise usados em sistemas de e-commerce. Essa combinação permitiu a criação de um modelo flexível, robusto e focado nas necessidades específicas das bibliotecas, mas que também tira proveito de boas práticas amplamente aplicadas no mercado digital.
 
-![image](https://github.com/user-attachments/assets/56bec824-1cc1-4af4-b35e-92cd8bc25051)
+![image](https://github.com/user-attachments/assets/8407791e-9d97-41f5-b084-8c19fd457e77)
 
 Inspirando-se em padrões de e-commerce, o acervo foi tratado como um catálogo de produtos, com funcionalidades de busca e filtros. A reserva de livros se assemelha a um carrinho de compras, enquanto os empréstimos foram modelados como pedidos em um e-commerce. Adaptações importantes incluíram o bloqueio de livros durante a reserva, notificações automáticas sobre prazos e multas, e o histórico de empréstimos, similar ao histórico de pedidos em lojas virtuais.
 
