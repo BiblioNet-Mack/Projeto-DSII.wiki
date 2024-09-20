@@ -16,6 +16,7 @@ Projeto para a disciplina de Desenvolvimento de Sistemas II do 3º semestre de S
 6. [Modelo de caso de uso](#6-modelo-de-caso-de-uso)
 7. [Modelo de domínio](#7-modelo-de-domínio)
 8. [Prototipação](#8-prototipação)
+9. [Análise de Requisitos](#9-análise-de-requisitos)
 
 ## 1. Problema ou oportunidade percebida
 Atualmente, bibliotecas e centros de leitura enfrentam desafios na gestão de empréstimos de livros, como a falta de controle sobre prazos de devolução, dificuldade em rastrear a disponibilidade de livros e ineficiência na comunicação com usuários. Há uma oportunidade de modernizar e automatizar esses processos, tornando-os mais ágeis e confiáveis por meio de um sistema de gerenciamento centralizado.
@@ -175,3 +176,56 @@ Para ter mais detalhes do protótipo é possível acessar o Figma pelos seguinte
 [Projeto BiblioNet](https://www.figma.com/design/8E92pM1y8HPF9zd9I6rshW/BiblioNet?node-id=0-1&m=dev&t=WJtzGg63YghH2VNs-1)
 
 [Protótipo Navegável](https://www.figma.com/proto/8E92pM1y8HPF9zd9I6rshW/BiblioNet?node-id=0-1&t=WJtzGg63YghH2VNs-1)
+
+## 9. Análise de Requisitos
+A análise de requisitos apresenta as funcionalidades, permissões e restrições internas ao sistema, com as requisições para utilização deste. Esta seção expõe as Regras de Negócio (RN), Requisitos Não Funcionais (RNF) e Requisitos Funcionais (RF).
+
+### 9.1. Regras de Negócio
+As regras de negócio são políticas adotadas pela empresa em relação ao seu sistema, são as condutas técnicas que a aplicação deve seguir conforme o negócio, sendo de extrema importância no conceito da fase de definição dos requisitos. Dessa forma, as seguintes regras foram elaboradas:
+
+![image](https://github.com/user-attachments/assets/1d97435a-3592-4a1a-a26d-579019b8f3b5)
+
+### 9.2. Requisitos Não Funcionais
+Os requisitos não funcionais, atuam como critérios na seleção e composição de uma arquitetura de software, descrevendo como o sistema realizará suas funcionalidades. Assim, os requisitos do sistema BiblioNet foram criados:
+
+**Segurança**
+* **RNF01 - Autenticação Obrigatória:** Toda utilização requer autenticação do usuário.
+* **RNF02 - Autenticação Multifator (MFA):** Para servidores da biblioteca, a autenticação deve ser realizada utilizando autenticação multifator (MFA).
+* **RNF03 - Acesso com Base no Perfil do Usuário:** O sistema deve restringir o acesso a diferentes funcionalidades com base no perfil do usuário (leitor, bibliotecário).
+* **RNF04 - Criptografia de Dados:** O sistema deve criptografar dados sensíveis dos usuários, como senhas e informações pessoais.
+* **RNF05 - Política de Privacidade:** O sistema deve implementar uma política de privacidade clara, que informe os usuários sobre como seus dados serão coletados, armazenados e utilizados, conforme a LGPD (Lei Geral de Proteção de Dados).
+
+**Usabilidade**
+* **RNF06 - Interface Clara e Intuitiva:** A interface do usuário deve ser projetada para ser clara, simples e intuitiva, com uma estrutura de navegação que facilite o acesso rápido às funcionalidades principais, como busca de livros, reserva, renovação e visualização de informações do usuário.
+* **RNF07 - Acessibilidade em Diferentes Dispositivos:** O sistema deve ser acessível e funcional em diferentes dispositivos e tamanhos de tela, incluindo desktops, tablets e smartphones.
+* **RNF08 - Padrões de Design:** Seguir um padrão de design simples. Deve-se utilizar ícones e menus que sejam autoexplicativos e consistentes em toda a aplicação.
+* **RNF09 - Feedback Visual e Auditivo:** Fornecer feedback visual e/ou auditivo (opcional) para ações realizadas pelo usuário, como confirmações de ações (reserva de livro, atualização de cadastro) e mensagens de erro claras.
+* **RNF10 - Acessibilidade e Inclusão:** O sistema deve ser projetado para ser acessível a todos os usuários, incluindo aqueles com deficiência. Deve seguir as diretrizes de acessibilidade da Web (WCAG), oferecendo suporte a leitores de tela, teclas de atalho e navegação simplificada por teclado. 
+
+**Confiabilidade**
+* **RNF11 - Tolerância a Falhas:** O sistema BiblioNet é projetado com redundância em componentes críticos. Em caso de falha de um servidor, o sistema  redireciona automaticamente o tráfego para servidores de backup, garantindo a continuidade do serviço sem interrupções perceptíveis para o usuário.
+* **RNF12 - Logs de operações:** O sistema mantém registros detalhados de todas as operações como reservas, empréstimos e alterações no catálogo. Esses logs ajudam a perceber falhas e facilitam a recuperação de informações em caso de erros no sistema, fornecendo uma auditoria confiável.
+* **RNF13 - Monitoramento:** A BiblioNet conta com um sistema de monitoramento contínuo, que detecta automaticamente possíveis falhas ou degradação de desempenho. Caso um problema seja detectado, alertas são gerados para que a equipe de suporte possa agir imediatamente, minimizando o impacto no usuário.
+* **RNF14 - Backup:** A implementação de backups periódicos garante que os dados do sistema possam ser restaurados rapidamente em caso de falhas críticas. Esses backups são armazenados em locais seguros, e procedimentos de restauração são testados regularmente para garantir que os dados possam ser recuperados sem perda significativa de informações.
+* **RNF15 - Consistência de Dados:** Mecanismos para garantir a consistência de dados em operações paralelas, como reservas simultâneas.  Procedimentos de reconciliação periódica para verificar a integridade do catálogo e registros de empréstimos.
+
+**Desempenho**
+
+Velocidade, facilidade e processamento isento de erros são de importância primordial no processamento da reserva e na atualização do status do livro, pois o leitor precisa saber se sua reserva foi confirmada e, outros usuários precisam saber se há ainda exemplares disponíveis. Caso contrário o leitor pode tentar reservar o mesmo livro mais de uma vez e outros usuários podem reservar um livro que não está mais disponível. Causando erros no sistema e uma má experiência.
+
+Tempo de resposta
+* **RNF16 - Tempo de Processamento de Reservas:** O sistema deve processar reservas em menos de 1 segundo, garantindo que os usuários recebam confirmações de reserva rapidamente.
+* **RNF17 - Atualização de Status em Tempo Real:** O status dos livros deve ser atualizado em tempo real, com uma latência máxima de 1 segundo, para que a disponibilidade esteja sempre refletida corretamente no sistema.
+
+Escalabilidade
+* **RNF18 - Capacidade de Usuários Simultâneos:** O sistema deve ser escalável o suficiente para suportar inúmeros usuários acessando e utilizando o sistema simultaneamente, sem afetar o tempo de resposta. Por exemplo, o sistema deve ser capaz de suportar até 500 usuários simultâneos sem comprometer o desempenho.
+* **RNF19 - Expansão do Catálogo:** O sistema deve ser capaz de gerenciar um aumento no número de livros cadastrados, passando de centenas para milhares de itens no catálogo, sem impactar a velocidade de busca e navegação pelos usuários. 
+
+### 9.3. Requisitos Funcionais
+Os requisitos funcionais descrevem o comportamento de uma função do sistema ou seus recursos. Segundo Sommerville (2018), "o requisito especifica o que o software deve fazer em termos de tarefas e serviços aos usuários, descrevendo em detalhes as funções do sistema, suas entradas, saídas e execuções".
+
+![image](https://github.com/user-attachments/assets/c80fe405-1573-475f-8c38-05e9ed4488ca)
+
+
+
+
