@@ -128,7 +128,7 @@ A modelagem do sistema de gerenciamento de empréstimos de livros foi realizada 
 
 Inspirando-se em padrões de e-commerce, o acervo foi tratado como um catálogo de produtos, com funcionalidades de busca e filtros. A reserva de livros se assemelha a um carrinho de compras, enquanto os empréstimos foram modelados como pedidos em um e-commerce. Adaptações importantes incluíram o bloqueio de livros durante a reserva, notificações automáticas sobre prazos e multas, e o histórico de empréstimos, similar ao histórico de pedidos em lojas virtuais.
 
-### 7.1 Análise dos atributos
+### 7.1. Análise dos atributos
 A partir do modelo construído, a seguinte Análise dos Atributos detalha as principais características de cada entidade do sistema.
 
 ![image](https://github.com/user-attachments/assets/08fe8a53-dd77-4345-ba6f-1c5d80af2680)
