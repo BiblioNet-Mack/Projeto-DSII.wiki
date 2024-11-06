@@ -17,6 +17,7 @@ Projeto para a disciplina de Desenvolvimento de Sistemas II do 3º semestre de S
 7. [Modelo de domínio](#7-modelo-de-domínio)
 8. [Prototipação](#8-prototipação)
 9. [Análise de Requisitos](#9-análise-de-requisitos)
+10. [Modelos de interação com aplicação de padrões GRASP](#10-modelos-de-interação-com-aplicação-de-padrões-GRASP)
 
 ## 1. Problema ou oportunidade percebida
 Atualmente, bibliotecas e centros de leitura enfrentam desafios na gestão de empréstimos de livros, como a falta de controle sobre prazos de devolução, dificuldade em rastrear a disponibilidade de livros e ineficiência na comunicação com usuários. Há uma oportunidade de modernizar e automatizar esses processos, tornando-os mais ágeis e confiáveis por meio de um sistema de gerenciamento centralizado.
@@ -225,6 +226,9 @@ Escalabilidade
 Os requisitos funcionais descrevem o comportamento de uma função do sistema ou seus recursos. Segundo Sommerville (2018), "o requisito especifica o que o software deve fazer em termos de tarefas e serviços aos usuários, descrevendo em detalhes as funções do sistema, suas entradas, saídas e execuções".
 
 ![image](https://github.com/user-attachments/assets/c80fe405-1573-475f-8c38-05e9ed4488ca)
+
+## 10. Modelos de interação com aplicação de padrões GRASP
+
 
 
 
