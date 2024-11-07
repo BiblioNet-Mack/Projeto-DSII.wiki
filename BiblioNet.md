@@ -228,14 +228,21 @@ Os requisitos funcionais descrevem o comportamento de uma função do sistema ou
 ![image](https://github.com/user-attachments/assets/c80fe405-1573-475f-8c38-05e9ed4488ca)
 
 ## 10. Modelos de interação com aplicação de padrões GRASP
-A partir do modelo de caso de uso foi possível desenvolver o seguinte diagrama de sequencia.
+A partir do modelo de caso de uso, foi possível desenvolver o seguinte diagrama de sequência.
 
+![Diagrama de Sequencia](https://github.com/user-attachments/assets/05693746-4296-41d8-aa7a-b566e5ebaa80)
 
-Na construção aplicamos os padrões GRASP para definir adequadamente responsabilidades aos objetos, os padrões utilizados foram:
-1. **Criador**
-1. **Criador**
-1. **Criador**
+Na construção, aplicamos os padrões GRASP para definir adequadamente responsabilidades aos objetos, os padrões utilizados foram:
+1. **Criador**: No diagrama de sequência, o ator `Leitor` solicita a reserva por `ctlReserva`, que registra uma instância de `Reserva`. Assim, `ctlReserva` assume a responsabilidade de criação da reserva. Por sua vez, a classe `Reserva` contém instâncias de `LivroReservado`, o que justifica que a criação de cada `LivroReservado` também seja de sua responsabilidade. 
 
+2. **Especialista na Informação**: A classe `Catalogo` é responsável por gerenciar e fornecer informações sobre os livros. Assim, `ctlReserva` solicita o método `getLivro()` de `Catalogo` para obter os dados de um livro específico, e também utiliza `atualizarLivro()` para manter as informações atualizadas. Esse design aproveita o princípio do `Especialista`, uma vez que `Catalogo` possui o conhecimento necessário sobre os livros.
 
+3. **Acoplamento Baixo**: No processo de reserva, `ctlReserva` solicita a `Catalogo` informações sobre os livros através do método `getLivro()` e atualiza o status do livro com `atualizarLivro()`. Esse design evita que `Reserva` ou `Leitor` acessem diretamente `Catalogo`, o que mantém o acoplamento baixo entre as classes. O `ctlReserva` serve como intermediário, garantindo que as classes só se comuniquem mediante interfaces controladas.
 
+4. **Controlador**: A classe `ctlReserva` atua como um controlador, centralizando o fluxo de operações de reserva iniciadas pelos leitores. Sua função é coordenar as solicitações entre o usuário (Leitor) e outras classes do sistema, como `Catalogo` e `Reserva`, isolando a lógica de controle da interface de usuário. Por não representar um conceito do domínio do problema, mas sim apoiar o fluxo interno do sistema, `ctlReserva` também pode ser vista como uma classe de "fabricação", focada em organizar e gerenciar o comportamento do sistema.
 
+5. **Coesão Alta**: As responsabilidades relacionadas à reserva são concentradas em `ctlReserva`, que lida com a criação de `Reserva`, verificação de irregularidades, e confirmação com `viewReserva`. Isso promove a coesão, já que `ctlReserva` concentra todas as funções relevantes para o processo de reserva em uma única classe, facilitando a manutenção e o entendimento do sistema.
+
+6. **Indireção**: O método `apresentarConfirmacaoReserva()` em `ctlReserva` exibe a confirmação da reserva ao `Leitor`. Essa operação introduz uma camada de indireção entre a interface do usuário e a lógica de reserva, aplicando o padrão de Indireção. Isso permite que o `Leitor` receba uma confirmação sem se preocupar com os detalhes do processo de reserva, garantindo que o sistema mantenha uma interface simples e um design flexível.
+
+7. **Variações Protegidas**: A lógica de verificação de irregularidades (`verificarIrregularidades()`) em `ctlReserva` encapsula as regras de negócio sobre quem pode ou não fazer uma reserva. Com isso, as regras de validação estão centralizadas em um único método, permitindo que futuras mudanças sejam aplicadas sem alterar o restante do código, o que é uma aplicação do padrão Variações Protegidas.
