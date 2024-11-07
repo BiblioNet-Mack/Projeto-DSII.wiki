@@ -228,7 +228,13 @@ Os requisitos funcionais descrevem o comportamento de uma função do sistema ou
 ![image](https://github.com/user-attachments/assets/c80fe405-1573-475f-8c38-05e9ed4488ca)
 
 ## 10. Modelos de interação com aplicação de padrões GRASP
+A partir do modelo de caso de uso foi possível desenvolver o seguinte diagrama de sequencia.
 
+
+Na construção aplicamos os padrões GRASP para definir adequadamente responsabilidades aos objetos, os padrões utilizados foram:
+1. **Criador**
+1. **Criador**
+1. **Criador**
 
 
 
