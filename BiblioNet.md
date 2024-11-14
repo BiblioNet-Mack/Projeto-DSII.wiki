@@ -18,6 +18,7 @@ Projeto para a disciplina de Desenvolvimento de Sistemas II do 3º semestre de S
 8. [Prototipação](#8-prototipação)
 9. [Análise de Requisitos](#9-análise-de-requisitos)
 10. [Modelos de interação com aplicação de padrões GRASP](#10-modelos-de-interação-com-aplicação-de-padrões-GRASP)
+11. [Modularização - Diagrama de componentes](#11-modularização---diagrama-de-componentes)
 
 ## 1. Problema ou oportunidade percebida
 Atualmente, bibliotecas e centros de leitura enfrentam desafios na gestão de empréstimos de livros, como a falta de controle sobre prazos de devolução, dificuldade em rastrear a disponibilidade de livros e ineficiência na comunicação com usuários. Há uma oportunidade de modernizar e automatizar esses processos, tornando-os mais ágeis e confiáveis por meio de um sistema de gerenciamento centralizado.
@@ -242,3 +243,18 @@ Na construção, aplicamos os padrões GRASP para definir adequadamente responsa
 4. **Controlador**: A classe `ctlReserva` atua como um controlador, centralizando o fluxo de operações de reserva iniciadas pelos leitores. Sua função é coordenar as solicitações entre o usuário (Leitor) e outras classes do sistema, como `Catalogo` e `Reserva`, isolando a lógica de controle da interface de usuário. Por não representar um conceito do domínio do problema, mas sim apoiar o fluxo interno do sistema, `ctlReserva` também pode ser vista como uma classe de "fabricação", focada em organizar e gerenciar o comportamento do sistema.
 
 5. **Coesão Alta**: As responsabilidades relacionadas à reserva são concentradas em `ctlReserva`, que lida com a criação de `Reserva`, verificação de irregularidades, e confirmação com `viewReserva`. Isso promove a coesão, já que `ctlReserva` concentra todas as funções relevantes para o processo de reserva em uma única classe, facilitando a manutenção e o entendimento do sistema.
+
+## 11. Modularização - Diagrama de componentes
+A partir do que já foi construído, elaboramos uma visão de alto nível do projeto, utilizando o diagrama de componentes, também descrevemos o motivo dos componentes estarem conectados.
+
+![BiblioNet](https://github.com/user-attachments/assets/6598338e-52da-4c3d-b4b8-c3c4570cd98e)
+
+1. **AutenticadorUsuario – Interface0 – SGBD**: O AutenticadorUsuario precisa consultar o SGBD para verificar credenciais de login e gerenciar dados de usuários. A Interface0 permite ao AutenticadorUsuario acessar o serviço do banco de dados para verificar a identidade dos usuários, armazenar novas credenciais, atualizar informações de autenticação e gerenciar sessões de usuários.
+
+2. **SGBD – Interface1 – GerenciadorCatalogo**: O GerenciadorCatalogo utiliza o SGBD para gerenciar o acervo de livros. Ele precisa acessar o serviço banco de dados para armazenar, atualizar e recuperar informações sobre os itens no catálogo (ex., adicionar um novo livro, atualizar o número de exemplares disponíveis, remover livros do catálogo). A Interface1 serve como ponto de acesso entre o GerenciadorCatalogo e o SGBD para essas operações.
+ 
+3. **SGBD – Interface2 – GerenciadorEmprestimo**: O GerenciadorEmprestimo utiliza o SGBD para gerenciar dados relacionados aos empréstimos de livros. A Interface2 permite que o GerenciadorEmprestimo acesse o banco de dados para registrar novos empréstimos, atualizar status de devoluções, consultar histórico de empréstimos de um usuário e manter o controle sobre os livros emprestados e disponíveis. Essa interação garante que os dados de empréstimo estejam sempre atualizados e sincronizados com o acervo.
+
+4. **GerenciadorEmprestimo – Interface3 – GerenciadorCatalogo**: O componente GerenciadorEmprestimo depende do GerenciadorCatalogo para verificar a disponibilidade de livros no catálogo antes de disponibilizar uma reserva. A interface Interface3 representa essa interação, onde o GerenciadorEmprestimo consulta o GerenciadorCatalogo para gerenciar corretamente as reservas de livros.
+
+5. **GerenciadorEmprestimo – Interface4 – GerenciadorReserva**: O GerenciadorReserva trabalha em conjunto com o GerenciadorEmprestimo para administrar o processo de reserva de livros antes do empréstimo. A Interface4 representa a comunicação entre esses dois componentes, onde o GerenciadorEmprestimo verifica com o GerenciadorReserva se há uma reserva ativa para um livro antes de disponibilizá-lo para empréstimo. Essa interação assegura que as reservas sejam respeitadas, evitando conflitos na disponibilidade dos livros.
