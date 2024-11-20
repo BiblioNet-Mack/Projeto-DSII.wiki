@@ -19,6 +19,7 @@ Projeto para a disciplina de Desenvolvimento de Sistemas II do 3º semestre de S
 9. [Análise de Requisitos](#9-análise-de-requisitos)
 10. [Modelos de interação com aplicação de padrões GRASP](#10-modelos-de-interação-com-aplicação-de-padrões-GRASP)
 11. [Modularização - Diagrama de componentes](#11-modularização---diagrama-de-componentes)
+12. [Arquitetura do sistema](#12-arquitetura-do-sistema)
 
 ## 1. Problema ou oportunidade percebida
 Atualmente, bibliotecas e centros de leitura enfrentam desafios na gestão de empréstimos de livros, como a falta de controle sobre prazos de devolução, dificuldade em rastrear a disponibilidade de livros e ineficiência na comunicação com usuários. Há uma oportunidade de modernizar e automatizar esses processos, tornando-os mais ágeis e confiáveis por meio de um sistema de gerenciamento centralizado.
@@ -258,3 +259,8 @@ A partir do que já foi construído, elaboramos uma visão de alto nível do pro
 4. **GerenciadorEmprestimo – Interface3 – GerenciadorCatalogo**: O componente GerenciadorEmprestimo depende do GerenciadorCatalogo para verificar a disponibilidade de livros no catálogo antes de disponibilizar uma reserva. A interface Interface3 representa essa interação, onde o GerenciadorEmprestimo consulta o GerenciadorCatalogo para gerenciar corretamente as reservas de livros.
 
 5. **GerenciadorEmprestimo – Interface4 – GerenciadorReserva**: O GerenciadorReserva trabalha em conjunto com o GerenciadorEmprestimo para administrar o processo de reserva de livros antes do empréstimo. A Interface4 representa a comunicação entre esses dois componentes, onde o GerenciadorEmprestimo verifica com o GerenciadorReserva se há uma reserva ativa para um livro antes de disponibilizá-lo para empréstimo. Essa interação assegura que as reservas sejam respeitadas, evitando conflitos na disponibilidade dos livros.
+
+## 12. Arquitetura do sistema
+Para a escolha da arquitetura escolhemos a "Arquitetura em camadas", porque organiza o sistema de forma clara e modular, separando responsabilidades como interface do usuário, lógica de negócios e persistência de dados. Essa abordagem facilita a manutenção, testes e futuras expansões, além de ser amplamente conhecida e suportada por tecnologias populares. É uma solução prática e eficiente para o escopo atual do sistema.
+
+![Diagrama em branco (2)](https://github.com/user-attachments/assets/635a9036-798d-4eab-9530-2e194d5c134c)
