@@ -263,4 +263,4 @@ A partir do que já foi construído, elaboramos uma visão de alto nível do pro
 ## 12. Arquitetura do sistema
 Na arquitetura escolhemos a "Arquitetura em camadas", porque organiza o sistema de forma clara e modular, separando responsabilidades como interface do usuário, lógica de negócios e persistência de dados. Essa abordagem facilita a manutenção, testes e futuras expansões, além de ser amplamente conhecida e suportada por tecnologias populares. É uma solução prática e eficiente para o escopo atual do sistema.
 
-![Diagrama em branco (2)](https://github.com/user-attachments/assets/635a9036-798d-4eab-9530-2e194d5c134c)
+![Diagrama em branco (3)](https://github.com/user-attachments/assets/5e0fde7b-f2f7-4ac5-a6c7-0e7011da32d5)
