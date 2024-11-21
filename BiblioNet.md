@@ -232,7 +232,8 @@ Os requisitos funcionais descrevem o comportamento de uma função do sistema ou
 ## 10. Modelos de interação com aplicação de padrões GRASP
 A partir do modelo de caso de uso, foi possível desenvolver o seguinte diagrama de sequência.
 
-![Diagrama de Sequencia](https://github.com/user-attachments/assets/05693746-4296-41d8-aa7a-b566e5ebaa80)
+![Diagrama de Sequencia](https://github.com/user-attachments/assets/6b6eb00b-7752-4cf8-b0dd-7a0bee39703a)
+
 
 Na construção, aplicamos os padrões GRASP para definir adequadamente responsabilidades aos objetos, os padrões utilizados foram:
 1. **Criador**: No diagrama de sequência, o ator `Leitor` solicita a reserva por `ctlReserva`, que registra uma instância de `Reserva`. Assim, `ctlReserva` assume a responsabilidade de criação da reserva. Por sua vez, a classe `Reserva` contém instâncias de `LivroReservado`, o que justifica que a criação de cada `LivroReservado` também seja de sua responsabilidade. 
